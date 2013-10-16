@@ -10,6 +10,7 @@
 
 ## Merging/administration
 * Contributors should avoid approving their own pull requests (an extra set of eyes is always a good thing)
+* Old branches should be removed once changes (via pull request) are merged with master?
 * Pull requests should be tested (on a local PHP server?) before merging
 * Admins should aim to avoid letting a pull request go for more than a week without merging or commenting
 * Before migrating changes from master to live, staging.steamlug.org should be checked for issues (aim to leave at least two days for any non-cosmetic changes so that others have a chance to test as well?)
