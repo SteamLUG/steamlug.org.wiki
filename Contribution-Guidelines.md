@@ -1,5 +1,4 @@
-# Draft contribution policy outline
-Expanded from IRC discussion.
+**Draft** contribution policy outline, expanded from IRC discussion.
 
 
 ## Contributing
