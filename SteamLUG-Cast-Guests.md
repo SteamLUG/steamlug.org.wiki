@@ -12,7 +12,7 @@
 
 ## Wishlist
 * SteamDB (Marlamin, xPaw)
-* Valve (jorgen?)
+* Valve ()
 * 7DFPS Haunt team (when we finally get something ready to release)
 * Croteam - Serious Sam
 * Klei - Don't Starve, Mark of the Ninja, Shank
