@@ -24,3 +24,5 @@
 * Cardboard Computer - Kentucky Route Zero
 * Team17 - Worms, Superfrog
 * Ryan Gordon
+* ThreeGates - Legends of Aethereus
+* Nordic Games - Painkiller H&D
