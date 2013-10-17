@@ -1,1 +1,1 @@
-Welcome to the Tasks-and-Bugs wiki!
+Welcome to the SteamLUG wiki!
