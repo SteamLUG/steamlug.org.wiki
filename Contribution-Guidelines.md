@@ -8,6 +8,10 @@
 * When a branch is considered ready to go live, it should be submitted as a pull request against the master branch
 * Do not submit pull requests against the live branch
 
+## Formatting
+* Commit messages should be terse and short (&lt;140)
+* Commit descriptions can and should contain full explanations of the changset
+
 ## Merging/administration
 * Contributors should avoid approving their own pull requests (an extra set of eyes is always a good thing)
 * Old branches should be removed once changes (via pull request) are merged with master?
