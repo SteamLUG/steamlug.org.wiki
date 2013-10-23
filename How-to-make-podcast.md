@@ -10,7 +10,7 @@ flac --picture="||||steamlug_cover.png" -o steamlugcast.master.flac steamlugcast
 #### Create the ogg:
 `oggenc -q 6 steamlugcast.master.flac`
 ##### Add album art to ogg:
-`vorbiscomment -a -t `cat steamlug_covercomment.txt` steamlugcast.master.ogg steamlugcast.output.ogg`
+`vorbiscomment -a -t $(cat steamlug_covercomment.txt) steamlugcast.master.ogg steamlugcast.output.ogg`
 
 #### Create the mp3:
 `ffmpeg -i steamlugcast.master.flac -id3v2_version 3 -q:a 1 steamlugcast.master.mp3`
