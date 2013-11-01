@@ -8,6 +8,8 @@
 ## Interested or Confirmed Guests
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Witch Beam - Assault Android Cactus (Sanatana Mishra)
+* Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
+* Beta Dwarf - Forced ()
 * (Cheese has invited more people, but can't recall them all off the top of his head)
 
 ## Wishlist
