@@ -10,6 +10,7 @@
 * Witch Beam - Assault Android Cactus (Sanatana Mishra)
 * Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
+* Phobic Studios - Glare (Jeff)
 * (Cheese has invited more people, but can't recall them all off the top of his head)
 
 ## Wishlist
