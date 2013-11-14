@@ -13,6 +13,7 @@
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
+* Doctor Entertainment - Gear Up (pulchr)
 * (Cheese has invited more people, but can't recall them all off the top of his head)
 
 ## Wishlist
