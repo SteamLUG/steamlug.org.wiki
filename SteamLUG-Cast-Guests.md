@@ -7,7 +7,7 @@
 * S01E13: Witch Beam - Assault Android Cactus (Sanatana Mishra)
 
 ## Interested or Confirmed Guests
-* S01E14? InterWave - Nuclear Dawn, Dark Matter (Nicholas Hastings)
+* S01E14: InterWave - Nuclear Dawn, Dark Matter (Nicholas Hastings)
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
