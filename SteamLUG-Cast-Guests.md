@@ -6,11 +6,11 @@
 * S01E11: flibitijibibo - Waveform, Porting (Ethan Lee)
 * S01E13: Witch Beam - Assault Android Cactus (Sanatana Mishra)
 * S01E14: InterWave - Nuclear Dawn, Dark Matter (Nicholas Hastings)
+* S02E02: Double Fine - Broken Age, The Cave, Stacking (Oliver Franzke)
 
 
 ## Interested or Confirmed Guests
-* S02E02: Double Fine - Broken Age, The Cave, Stacking (Oliver Franzke)
-* Muse Games - Guns of Icarus Online (Matthew Hartman)
+* S02E04: Muse Games - Guns of Icarus Online (Matthew Hartman)
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
