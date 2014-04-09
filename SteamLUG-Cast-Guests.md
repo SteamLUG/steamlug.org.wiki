@@ -11,14 +11,14 @@
 
 ## Interested or Confirmed Guests
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
-* Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
+* S02E08? Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
 * Doctor Entertainment - Gear Up (pulchr)
-* (Cheese has invited more people, but can't recall them all off the top of his head)
 * Unity Technologies - Unity (Tak)
+* S02E09? Leadwerks - Josh Klint
 
 ## Wishlist
 * SteamDB (Marlamin, xPaw)
