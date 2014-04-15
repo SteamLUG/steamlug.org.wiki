@@ -11,7 +11,7 @@
 
 ## Interested or Confirmed Guests
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
-* S02E08? Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
+* Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
