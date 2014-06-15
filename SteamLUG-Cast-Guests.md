@@ -8,17 +8,18 @@
 * S01E14: InterWave - Nuclear Dawn, Dark Matter (Nicholas Hastings)
 * S02E02: Double Fine - Broken Age, The Cave, Stacking (Oliver Franzke)
 * S02E04: Muse Games - Guns of Icarus Online (Matthew Hartman)
+* S02E09: Leadwerks (Josh Klint)
+* S02E10: Nordic Games - TBA (Leszek Godlewski)
+* S02E11: Over The Moon Games - The Fall (John Warner)
 
 ## Interested or Confirmed Guests
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
-* Painkiller HD (Leszek Godlewski - formerly of The Farm 51)
 * Beta Dwarf - Forced ()
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
 * Doctor Entertainment - Gear Up (pulchr)
 * Unity Technologies - Unity (Tak)
-* S02E09? Leadwerks - Josh Klint
 
 ## Wishlist
 * SteamDB (Marlamin, xPaw)
@@ -28,10 +29,9 @@
 * Klei - Don't Starve, Mark of the Ninja, Shank
 * Wolfire
 * Humble
-* Mike Bithel
+* Mike Bithell
 * Nixie Pixel
 * Cardboard Computer - Kentucky Route Zero
 * Team17 - Worms, Superfrog
 * Ryan Gordon
 * ThreeGates - Legends of Aethereus
-* Nordic Games - Painkiller H&D
