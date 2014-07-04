@@ -10,5 +10,12 @@ You’re **encouraged** to mention your game/games/website/twitter, and we're al
 
 After the interview/chat portion is over, we like to record goodbyes even if you’re staying around for the rest of the recording (but don’t feel you have to, we understand your time is important) just to improve the cast edit.
 
-We’d like to collect a headshot/avatar (say, your twitter/steam profile picture) to use in our notes.
-And we will contact you a few days after the recording with a live link of the cast!
+We’d like to collect a headshot/avatar (say, your twitter/steam profile picture) to use in our notes, and we will contact you a few days after the recording with a live link of the cast.
+
+Here are some helpful URLs and don't be afraid to reach out and ask questions if you have any!
+* [SteamLUG Cast Countdown and Episode Archive](https://steamlug.org/cast)
+* [SteamLUG Mumble Server Details](https://steamlug.org/mumble)
+* Email contact: cast@steamlug.org
+
+
+We look forward to chatting with you on the show!
