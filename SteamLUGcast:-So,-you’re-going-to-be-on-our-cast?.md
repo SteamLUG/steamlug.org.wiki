@@ -4,7 +4,7 @@ We’re excited to have you join us! We record our show using a common multiplay
 
 We prefer you being available around 15 minutes before we start, as microphone checks (volume levels) and just making you comfortable with us tends to make a better atmosphere. Mumble uses a username and access control list system to allow us to promote our guests to speakers ‐ if you have an often‐used nickname, make us aware so we can get you all sorted beforehand.
 
-We like to produce a runsheet ahead of time, on our shared Google Doc and we usually give you access to this days before the recording - we welcome you adding things you’d like to discuss about your game, or about us/platform! - and our live listeners also have access while we’re recording so they can see URLs and possibly share related information as we talk.
+We like to produce a runsheet ahead of time, on our shared Google Doc and we usually give you access to this days before the recording - we welcome you adding things you’d like to discuss about your game, or about us/Linux gaming! - and our live listeners also have access while we’re recording so they can see URLs and possibly share related information as we talk.
 
 You’re **encouraged** to mention your game/games/website/twitter, and we're always happy to respond to questions that you might have!
 
