@@ -13,15 +13,19 @@
 * S02E11: Over The Moon Games - The Fall (John Warner)
 
 ## Interested or Confirmed Guests
+* S02E15: Feral Interactive - XCOM: Enemy Unknown (Edwin Smith)
+* S02E16: Double Fine - Spacebase DF-9, The Cave (JP LeBreton)
+* Unity Technologies - Unity (Tak)
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Beta Dwarf - Forced ()
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
 * Doctor Entertainment - Gear Up (pulchr)
-* Unity Technologies - Unity (Tak)
 
 ## Wishlist
+* Brace Yourself Games - Crypt of the NecroDancer (Ryan Clark)
+* Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
 * SteamDB (Marlamin, xPaw)
 * Valve
 * 7DFPS Haunt team (when we finally get something ready to release)
