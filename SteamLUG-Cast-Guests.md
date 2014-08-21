@@ -10,11 +10,11 @@
 * S02E04: Muse Games - Guns of Icarus Online (Matthew Hartman)
 * S02E09: Leadwerks (Josh Klint)
 * S02E10: Nordic Games - TBA (Leszek Godlewski)
-* S02E11: Over The Moon Games - The Fall (John Warner)
-
-## Interested or Confirmed Guests
+* S02E12: Over The Moon Games - The Fall (John Warner)
 * S02E15: Feral Interactive - XCOM: Enemy Unknown (Edwin Smith)
 * S02E16: Double Fine - Spacebase DF-9, The Cave (JP LeBreton)
+
+## Interested or Confirmed Guests
 * Unity Technologies - Unity (Tak)
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Beta Dwarf - Forced ()
@@ -22,6 +22,7 @@
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
 * Doctor Entertainment - Gear Up (pulchr)
+* Duangle - Nowhere (Leonard and Sylvia Ritter)
 
 ## Wishlist
 * Brace Yourself Games - Crypt of the NecroDancer (Ryan Clark)
