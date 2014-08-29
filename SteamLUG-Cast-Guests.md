@@ -15,9 +15,10 @@
 * S02E16: Double Fine - Spacebase DF-9, The Cave (JP LeBreton)
 
 ## Interested or Confirmed Guests
-* Unity Technologies - Unity (Tak)
-* TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Beta Dwarf - Forced ()
+* Unity Technologies - Unity (Tak)
+* Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
+* TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Phobic Studios - Glare (Jeff)
 * Digital Arrow - (Norbert Varga)
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS)
