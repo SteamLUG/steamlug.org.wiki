@@ -26,6 +26,7 @@
 * Doctor Entertainment - Gear Up (pulchr)
 * Duangle - Nowhere (Leonard and Sylvia Ritter)
 * Insomniac - Slow Down, Bull (Wertle)
+* Celsius Game Studios - Drifter (Sven Bergström)
 
 ## Wishlist
 * Brace Yourself Games - Crypt of the NecroDancer (Ryan Clark)
