@@ -17,6 +17,7 @@
 * S02E19: Unity Technologies (Levi Bard)
 
 ## Interested or Confirmed Guests
+* S03E04: Icculus - ALL THE THINGS (Ryan Gordon)
 * Beta Dwarf - Forced ()
 * Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
@@ -42,5 +43,4 @@
 * Nixie Pixel
 * Cardboard Computer - Kentucky Route Zero
 * Team17 - Worms, Superfrog
-* Ryan Gordon
 * ThreeGates - Legends of Aethereus
