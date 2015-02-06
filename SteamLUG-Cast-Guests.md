@@ -18,8 +18,9 @@
 
 ## Interested or Confirmed Guests
 * S03E04: Icculus - ALL THE THINGS (Ryan Gordon)
-* Beta Dwarf - Forced ()
 * Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
+* Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
+* Beta Dwarf - Forced ()
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Phobic Studios - Glare (Jeff) - now defunct?
 * Digital Arrow - (Norbert Varga)
@@ -31,7 +32,6 @@
 
 ## Wishlist
 * Brace Yourself Games - Crypt of the NecroDancer (Ryan Clark)
-* Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
 * SteamDB (Marlamin, xPaw)
 * Valve
 * 7DFPS Haunt team (when we finally get something ready to release)
