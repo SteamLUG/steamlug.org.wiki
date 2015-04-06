@@ -15,10 +15,10 @@
 * S02E16: Double Fine - Spacebase DF-9, The Cave (JP LeBreton)
 * S02E18: Portal Pro, Rexaura, etc. (Mevious)
 * S02E19: Unity Technologies (Levi Bard)
-
-## Interested or Confirmed Guests
 * S03E04: Icculus - ALL THE THINGS (Ryan Gordon)
 * S03E06: Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
+
+## Interested or Confirmed Guests
 * S03E12?: Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
 * Beta Dwarf - Forced ()
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
