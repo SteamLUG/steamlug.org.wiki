@@ -19,6 +19,7 @@
 * S03E06: Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
 
 ## Interested or Confirmed Guests
+* S03E10: Insomniac/Wertle - Slow Down, Bull (Lisa Brown)
 * S03E12?: Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
 * Beta Dwarf - Forced ()
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
@@ -27,7 +28,6 @@
 * Marykate Clarke - XBox writer/reviewer (console writer's perspectives on SteamOS?)
 * Doctor Entertainment - Gear Up (pulchr)
 * Duangle - Nowhere (Leonard and Sylvia Ritter)
-* Insomniac - Slow Down, Bull (Wertle)
 * Celsius Game Studios - Drifter (Sven Bergström)
 
 ## Wishlist
