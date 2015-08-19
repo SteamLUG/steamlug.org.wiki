@@ -17,10 +17,10 @@
 * S02E19: Unity Technologies (Levi Bard)
 * S03E04: Icculus - ALL THE THINGS (Ryan Gordon)
 * S03E06: Defiant Development - Hand of Fate (Morgan Jaffit, Dan Treble?)
+* S03E10: Insomniac/Wertle - Slow Down, Bull (Lisa Brown)
+* S03E12: Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
 
 ## Interested or Confirmed Guests
-* S03E10: Insomniac/Wertle - Slow Down, Bull (Lisa Brown)
-* S03E12?: Knockout Games - Porter of Hoard, Super Splatters, Braid, Quadrilateral Cowboy (Aaron Melcher)
 * Beta Dwarf - Forced ()
 * TwoTribes - Toki Tori, Rush, Edge (Collin van Ginkle)
 * Phobic Studios - Glare (Jeff) - now defunct?
