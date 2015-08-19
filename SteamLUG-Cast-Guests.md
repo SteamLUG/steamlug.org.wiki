@@ -45,3 +45,7 @@
 * Team17 - Worms, Superfrog
 * ThreeGates - Legends of Aethereus
 * Aaron San Filippo - Race The Sun
+* Daniel West - Airscape dev
+* Kain Shin - Magic Circle
+* Dan Marshal - The Swindle
+* someone from 5 Lives - Satellite Reign
