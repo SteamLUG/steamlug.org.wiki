@@ -19,3 +19,11 @@ flac --picture="||||steamlug_cover.png" -o steamlugcast.master.flac steamlugcast
 
 #### Fix:
 ID3v2 Genre, Year, Artist, Comment … in fact, fix ALL the tags.
+* Titel: e`<nr>` - Title With Capitals
+* Interpreter: SteamLUG
+* Album: SteamLUG cast
+* Genre: Podcast
+* Titel: `<episode nr>`
+* CD: `<season nr>`
+* Year: `<year of recording>`
+* Comment: `SteamLUG Cast is a casual, fortnightly audiocast which aims to provide interesting news and discussion for the SteamLUG and broader Linux gaming communities.`
